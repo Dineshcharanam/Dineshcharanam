@@ -57,7 +57,7 @@ Entry-level cybersecurity professional (**B.E., Chandigarh University, 2024**) w
 | Project | Stack | Highlights |
 |---|---|---|
 | **[Online-Voting-System](https://github.com/Dineshcharanam/Online-Voting-System)** | Python · TCP Sockets · Threading · Tkinter · Pandas | Client-server voting application with threaded request handling, voter authentication, eligibility checks, admin panel, and live tallying (with documented security hardening roadmap). |
-| **Cloud SOC Monitoring & Incident Response** *(Lab)* | AWS (EC2, IAM, VPC) · Wazuh · Splunk | End-to-end cloud SOC setup with least-privilege IAM, centralized log ingestion, custom detection rules for brute-force & privilege escalation, and simulated alert triage. |
+| **[Cloud SOC Monitoring & Incident Response](https://github.com/Dineshcharanam/cloud-soc-aws-wazuh-splunk)** | AWS (EC2 Ubuntu/Windows, IAM, VPC) · Wazuh · Splunk · Wireshark · Burp Suite | End-to-end cloud SOC architecture, least-privilege IAM, custom MITRE-mapped Wazuh rules, Splunk SPL queries, brute-force & privilege-escalation triage playbooks, and OWASP Juice Shop packet analysis notes. |
 | **Web App VAPT Lab — OWASP Juice Shop** *(Lab)* | Docker · Burp Suite · OWASP ZAP | Structured assessment covering SQLi, XSS, Broken Access Control, and authentication flaws with severity classification and remediation reporting. |
 
 ---
